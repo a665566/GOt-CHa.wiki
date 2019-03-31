@@ -4,4 +4,4 @@
 
 &nbsp; | system inward | system upward
 --- | --- | ---
-cervix | content cell 1 | content cell 2
+**cervix** | content cell 1 | content cell 2
