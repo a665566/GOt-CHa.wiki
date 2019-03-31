@@ -1,6 +1,6 @@
 # backbone & orthoses
 
-### this is a public menu
+### this is a public menu whose mirror is [here]()
 
 &nbsp; | system inward | wiki | system upward | wiki
 --- | --- | --- | --- | ---
