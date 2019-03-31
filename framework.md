@@ -6,4 +6,4 @@
 --- | --- | --- | --- | ---
 **cervix** | &nbsp; | &nbsp; | Rāma Viṣṇu Candra’s Clifftop Ombudsmanship’s [GOt-CHa](https://clifftop-ombudsmanship.github.io/GOt-CHa/) | [wiki](https://github.com/clifftop-ombudsmanship/GOt-CHa/wiki)
 **cervico-thorax** | &nbsp; | wiki | &nbsp; | wiki
-**thorax** | Trivikrama’s [Clifftop](https://dev.azure.com/tri9vikrama/_git/Clifftop) | &nbsp; | &nbsp; | &nbsp;
+**thorax** | Trivikrama’s [Clifftop](https://dev.azure.com/tri9vikrama/_git/Clifftop?path=%2Findex.html) | &nbsp; | &nbsp; | &nbsp;
