@@ -4,7 +4,7 @@
 
 &nbsp; | system inward | wiki | system upward | wiki
 --- | --- | --- | --- | ---
-**c1 atlas** | &nbsp; | &nbsp; | &nbsp; | Trivikrama’s GitHub [C1-Atlas](https://github.com/Tri9vikrama/C1-Atlas/wiki/a665566%E2%80%99s-Git-framework)
+**c1 atlas** | &nbsp; | &nbsp; | &nbsp; | Trivikrama’s GitHub [C1-Atlas](https://github.com/Tri9vikrama/C1-Atlas/wiki/a665566%E2%80%99s-Git-framework) wiki
 **cervix** | &nbsp; | &nbsp; | Rāma Viṣṇu Candra’s Clifftop Ombudsmanship’s [GOt-CHa](https://clifftop-ombudsmanship.github.io/GOt-CHa/) GitHub Pages site | its [wiki](https://github.com/clifftop-ombudsmanship/GOt-CHa/wiki)
 **cervico-thorax** | &nbsp; | Apollōn’s Azure DevOps [Clifftop](https://dev.azure.com/a665566/Clifftop/_wiki/wikis/Clifftop.wiki?pagePath=%2Fis%3Acervicothorax) wiki | &nbsp; | Apollōn’s GitHub [Clifftop](https://github.com/a665566/Clifftop/wiki/is:cervicothorax) wiki
 **thorax** | Trivikrama’s Azure DevOps [Clifftop](https://dev.azure.com/tri9vikrama/_git/Clifftop?path=%2Findex.html) | [wiki](https://dev.azure.com/tri9vikrama/Clifftop/_wiki/wikis/Clifftop.wiki) | Trivikrama’s [Clifftop](https://tri9vikrama.github.io/Clifftop/) GitHub Pages site | &nbsp;
