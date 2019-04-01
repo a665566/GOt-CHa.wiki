@@ -1,5 +1,4 @@
 # backbone & orthoses
-
 ### this is Idempotent Schema’s primary public menu (also mirrored [here](https://dev.azure.com/a665566/_git/Clifftop?path=%2Fframework.html))
 
 &nbsp; | system inward | wiki | system upward | wiki
